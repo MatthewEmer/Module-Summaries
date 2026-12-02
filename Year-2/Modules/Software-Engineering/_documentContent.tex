@@ -425,6 +425,30 @@ This might not occur immediately, and may instead seed a later system crash.}
     \item Testing is done by an independent party.
 \end{enumerate}}
 
+\subsubsection{Designing Test Cases from User Stories}
+
+This lecture was taught by \hyperref[lecturer-nellybencomo]{Dr Nelly Bencomo}.
+
+\separate{7}\definition{Equivalence Class}{An \underline{equivalence class} is a group of inputs (or situations) that we expect the system to treat the same way. 
+In testing, we group inputs into these classes so that we don't have to test every possible value.
+These groups should be created by grouping together behaviour (i.e., too short, missing a digit, etc.).
+
+These groups are used within \underline{equivalence partitioning} testing.}
+
+\separate{7}\definition{Test Oracle}{A \underline{test oracle} is the rule or source that tells us whether the system behaved correctly.
+Some common types of oracles are:
+\begin{itemize}
+    \item \textit{Requirements-based}: an expected output/message/behaviour from the specification.
+    \item \textit{Example/golden result}: a known correct output for a given input.
+    \item \textit{Property/invariant}: something that must always be true.
+    \item \textit{Comparator}: a comparison between the new version and an old version, or between two different implementations.
+\end{itemize}}
+
+\separate{7}\definition{BVA}{\underline{Boundary value analysis} targets the edges of an input range where off-by-oone errors are common.}
+
+\separate{7}\definition{Severity}{When classifying failure risks, we use \underline{severity}.
+This measures the potential impact of a bug and is generally used alongside likelihood to calculate a risk value (from their product) for each bug.}
+
 \section{Legal, Social, Ethical, and Professional Issues}
 
 This recommended reading for this sub-topic is:
