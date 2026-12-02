@@ -356,6 +356,75 @@ Vertical spacing shows ordering, not necessarily elapsed time.}
 \end{itemize}
 We also have \textit{guard conditions}, which are encased in square brackets, and dashed horizontal separators indicating the boundary between operands.}
 
+\subsection{Testing}
+
+\subsubsection{A Testing Perspective}
+
+This lecture was taught by \hyperref[lecturer-nellybencomo]{Dr Nelly Bencomo}.
+
+\separate{7}\definition{Testing}{Myers (\comment{citation?}) defines \underline{testing} as
+\say{the process of executing a program with the intention of finding errors}
+similarly, Dijstra (\comment{citation?}) defines it as a tool that 
+\say{can show the presence of bugs but never their absence}.
+
+We define \underline{software testing} as the process of validating and verifying that a computer program/application /product:
+meets the requirements that guided its design and development;
+works as expected;
+can be implemented with the same characteristics;
+and satisfies the needs of the stakeholders.}
+
+\separate{7}\definition{Error}{An \underline{error} is a mistake made when designing (or coding), which may be of logic or of interpretation. 
+They are often termed \say{bugs} and are usually not detectable by a compiler.}
+
+\separate{7}\definition{Fault}{A \underline{fault} is the result of an error.
+Faults may be of commission (something that should be different), or omission (something absent).
+The latter tend to be harder to detect and resolve.}
+
+\separate{7}\definition{Failure}{A \underline{failure} occurs when a fault executes.
+This might not occur immediately, and may instead seed a later system crash.}
+
+\separate{7}\definition{Test}{A \underline{test} exercises the software with test cases to check correctness or to find faults.}
+
+\separate{7}\definition{Test Case}{A \underline{test case} is a set of inputs together with expected outputs.}
+
+\separate{7}\definition{V-Model}{The \underline{v-model} of testing splits the process into four sections:
+\begin{enumerate}
+    \item \textit{Unit testing} tests to check that a unit/component matches its unit design.
+        A good unit test:
+        \begin{itemize}
+            \item Is able to be fully automated.
+            \item Has complete control over all the pieces running.
+            \item Can be run in any order if it is part of many other tests.
+            \item Runs in memory.
+            \item Consistently returns the same result.
+            \item Runs fast.
+            \item Tests a single logical concept in the system.
+            \item Is readable and maintainable.
+            \item Is trustworthy.
+        \end{itemize}
+    \item \textit{Integration testing} tests that the software matches the system design.
+        It is generally split into one of:
+        \begin{itemize}
+            \item The \textit{big bang} integration testing approach is used to find the bugs when all the developed modules interact with each other and create a complete software system.
+            \item The \textit{top-down} integrated testing approach tests all top-level modules first, then their sub-modules are tested from top to bottom.
+            \item The \textit{bottom-up} integrated testing approach tests all bottom-level sub-modules first, then the main modules are tested from bottom to top step-by-step.
+        \end{itemize}
+    \item \textit{System testing} tests that the system matches the system specification.
+    \item \textit{User acceptance testing} tests that the software meets the requirements documentation.
+\end{enumerate}}
+
+\separate{7}\definition{Principles of Software Testing}{We define the \underline{principles of software testing} as:
+\begin{enumerate}
+    \item Testing shows the presence of defects, not their absence.
+    \item Exhaustive testing is impossible.
+    \item Early testing saves time and money.
+    \item Defect clustering - A small number of modules often contain the majority of defects.
+    \item Pesticide paradox - Running the same test cases repeatedly over time will eventually fail to detect new defects.
+    \item Testing is context-dependent.
+    \item An absence of errors is a fallacy.
+    \item Testing is done by an independent party.
+\end{enumerate}}
+
 \section{Legal, Social, Ethical, and Professional Issues}
 
 This recommended reading for this sub-topic is:
