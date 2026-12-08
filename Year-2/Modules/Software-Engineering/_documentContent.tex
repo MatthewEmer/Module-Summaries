@@ -449,6 +449,44 @@ Some common types of oracles are:
 \separate{7}\definition{Severity}{When classifying failure risks, we use \underline{severity}.
 This measures the potential impact of a bug and is generally used alongside likelihood to calculate a risk value (from their product) for each bug.}
 
+\subsection{AI in Software Engineering}
+
+\comment{MARC NORTH - see the slides}
+
+\subsubsection{Introduction to AI Engineering}
+
+90\% of software professionals now use AI \comment{DORA 2025}, 80\%+ says AI has made them more productive \comment{DORA 2025}, 75\% of Google's new code is AI-generated \comment{Google, April 2026}.
+
+\separate{7}LLMs can be treated as a higher level of abstraction:
+\begin{enumerate}
+    \item LLMs (2020s): Plain English instead of code.
+    \item Low-code and MDE (2000s): Models and drag-and-drop instead of code.
+    \item Memory management (1990s): Java and C\# - no more malloc and free.
+    \item High-level languages (1970s): Portable code, no more juggling registers.
+    \item Assembly (1950s): Mnemonics instead of raw machine code.
+\end{enumerate}
+
+\separate{7}While AI can be used for around 70\% of coding, the remaining 30\% (including edge cases, security, and integration) is still easier by hand.
+Only 20\% of developers use AI to deploy or run production systems \comment{Addy Osmani}.
+
+\separate{7}RISKS: 45\% of AI code samples failed security tests \comment{veracode 2025}, 46\% of developers distrust the accuracy of ai output \comment{stack overflow 2025}, 7.2\% drop in delivery stability per 25\% rise in ai use \comment{dora 2024}.
+
+\subsubsection{Using AI as an Engineer}
+
+\separate{7}\definition{Agentic Engineering}{\underline{Agentic engineering} is where AI agents write much of the code, but you direct the work and stay responsible for its quality. \comment{Karpathy, Simon Willison and others}.
+\comment{add the graph and source}. \comment{instructions, skills, mcp, subagents}.
+\begin{itemize}
+    \item \textit{Instructions}: Standing context the agent always reads (i.e., \textit{AGENTS.md} file that tells it to write tests).
+    \item \textit{Skills}: Reusable know-how that it loads when relevant.
+    \item \textit{MCP}: Connections to real tools and data.
+    \item \textit{Subagents}: Separate agents with a focused job (i.e., having a review agent).
+\end{itemize}
+We can also aim to bring determinism back by: 
+having scripts to automatically format the file it has edited; 
+unit tests and secret scanning before commits; 
+running a full test suite, static analysis, and security scans on every push;
+and then the human should then review all the test and code before merging.}
+
 \section{Legal, Social, Ethical, and Professional Issues}
 
 This recommended reading for this sub-topic is:

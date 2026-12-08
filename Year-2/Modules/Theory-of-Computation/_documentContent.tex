@@ -383,6 +383,25 @@ The start state of the new automaton is the copy of the start state in \(M_1\).
 In each \(M_i\), replace each transition of the form \(p \xrightarrow{a} q\) where \(p \in F_i\) by the transition \(p \xrightarrow{a} r\) where \(r\) is the copy of \(q\) in \(M_{i+1}\) (in \(M_1\) if \(i=k\)).
 The set of accepting states in the new automaton could be any (copy of) the set \(F_i\) in \(M_i\).}
 
+\subsubsection{Computational Tree Logic}
+
+\definition{State-Formula}{A \underline{state-formula} in CTL is defined by the following grammar (in which brackets are omitted).
+\begin{equation}
+    \Phi := \text{true} | a | \Phi_1 \land \Phi_2 | \lnot \Phi | \textbf{A}\varphi | \textbf{E}\varphi
+\end{equation}
+where \(a\) is an atomic proposition, \(\Phi_1,\Phi_2\) are state-formulae, and \(\varphi\) is a path-formula.}
+
+\separate{7}\definition{Path-Formula}{A \underline{path-formula} is defined by 
+\begin{equation}
+    \varphi := \textbf{X}\Phi | \textbf{G}\Phi | \textbf{F}\Phi | \Phi_1\textbf{U}\Phi_2 | \Phi_1\textbf{W}\Phi_2
+\end{equation}
+Here \textbf{A} (for all) and \textbf{E} (there exists) are quantifiers over paths, and \textbf{X} (next), \textbf{G} (globally/always), \textbf{F} (finally/eventually), \textbf{U} (until), and \textbf{W} (weak until/unless) are path-specific quantifiers.
+
+Informally, the quantifiers should come in pairs - a quantifier over paths followed by a path-specific one.
+Thus, \(\textbf{A}\textbf{X}(a \land \textbf{E}\textbf{G}(b \land \lnot c))\) is a well-formed CTL formula, while \(\textbf{A}\textbf{X}(a \land \textbf{G}(b \land \lnot c))\) is not.}
+
+\comment{Continue from slide 3.}
+
 \section{Algorithms and Complexity}
 
 This section is taught by \hyperref[lecturer-toc-sukanyapandey]{Dr Sukanya Pandey}. The recommended reading for this topic is: 
