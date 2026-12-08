@@ -758,7 +758,7 @@ where \(s.e.\) is standard error, \(\alpha = 1 - \text{confidence value}\) (call
 
 For example, if we want to have a 95\% confidence interval, \(\alpha = 0.05\), and the \(Z\)-score is calculated where the area under the curve equals 2.5\%, e.g., \(Z \frac{0.05}{2} = Z_{0.025} \rightarrow z = -1.96\).}
 
-\subsubsection{Hypothesis Testing}
+\subsection{Hypothesis Testing}
 
 \definition{Hypothesis Testing}{\underline{Hypothesis testing} is a statistical method that uses sample data to evaluate a hypothesis about a population parameter.
 It involves two parts: a hypothesis and a process to determine if we can reject the hypothesis.
@@ -776,6 +776,34 @@ It states a specific difference between a parameter and a specific value.
     \item If the p-value is smaller than the significance level, reject \(H_0\) and accept \(H_1\).
     \item Otherwise there is no significant evidence to reject \(H_0\).
 \end{enumerate}}
+
+\separate{7}\definition{Test Statistic}{The \underline{test statistic} is a value used in making a decision about the null hypothesis, and is found by converting the sample statistic to a score with the assumption that the null hypothesis is true.}
+
+\separate{7}\definition{Type I Error}{A \underline{Type I error} is the mistake of rejecting the null hypothesis when it is true.
+The probability of this error occurring is represented by \(\alpha\).}
+
+\separate{7}\definition{Type II Error}{A \underline{Type II error} is the mistake of failing to reject the null hypothesis when it is false.
+The probability of this error occurring is represented by \(\beta\).}
+
+\separate{7}For any fixed \(\alpha\), an increase in the sample size \(n\) will cause a decreae in \(\beta\).
+
+For any fixed sample size \(n\), a decrease in \(\alpha\) will cause an increase in \(\beta\).
+Conversely, an increase in \(\alpha\) will cause a decrease in \(\beta\).
+
+To decrease both \(\alpha\) and \(\beta\), increase the sample size.
+
+\separate{7}\definition{Power of a Hypothesis Test}{The \underline{power of a hypothesis test} is the probability \((1-\beta)\) of rejecting a false null hypothesis, which is computed by using a particular significance level \(\alpha\) and a particular value of the population parameter that is an alternative to the value assumed true in the null hypothesis.
+
+That is, the power of the hypothesis test is the probability of supporting an alternative hypothesis that is true.}
+
+\subsubsection{T-Distributions}
+
+With modest sample sizes, we need to make a correction for the fact that our distribution of sample means is not actually normal.
+
+\separate{7}\definition{T-Distribution}{The \underline{t-distribution} achieves this.
+It is really a family of distributions, one for each sample size. 
+It has a lower peak and wider tails than the normal distribution to capture the fact that small samples will produce extremely inaccurate estimates more often.
+It has a degree of freedom of \(n-1\).}
 
 \section{Data Cleaning and Analytics}
 
