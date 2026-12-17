@@ -277,12 +277,10 @@ This lecture was taught by \hyperref[lecturer-nellybencomo]{Dr Nelly Bencomo}.
 
 \subsubsection{Models in Software Engineering}
 
-\definition{Model}{A \underline{model} has a purpose. 
-A \underline{model} describes some entity that exists or is intended to exist in the future.
-A \underline{model} is an abstraction, that is, it does not describe details of the entity that are not of interest to the audience of the model.
-\comment{(Stachowiak, 1973), not in Bibliography yet}.
+\definition{Model}{A \underline{model} has a purpose that describes some entity that exists or is intended to exist in the future.
+[It] is an abstraction, that is, it does not describe details of the entity that are not of interest to the audience of the model \hyperref[cit:Allgemeine Modelltheorie]{(Stachowiak, 1973)}.
 
-According to \comment{Bran Selic (2003), (not in bib)}, a model should be:
+According to \hyperref[cit:The pragmatics of model-driven development]{Bran Selic (2003)}, a model should be:
 \begin{itemize}
     \item \textit{Abstract}: Emphasise important aspects, hide irrelevant ones.
     \item \textit{Understandable}: Expressed in a form readily understood by users.
@@ -291,17 +289,14 @@ According to \comment{Bran Selic (2003), (not in bib)}, a model should be:
     \item \textit{Inexpensive}: Cheaper to construct and study than the system.
 \end{itemize}}
 
-\say{Models are better than code for answering high-level abstraction questions stated by different stakeholders.} \comment{(Czarn04), not in Bibliography yet}.
-
-Models capture the intentions of stakeholders more precisely, ignore more implementation-oriented facts, and are more amenable to analysis.
-
-\say{Models provide information about consequences of building artefacts before they are actually made.}  \comment{(Ludew03), not in Bibliography yet}.
+\say{Models are better than code for answering high-level abstraction questions stated by different stakeholders.} \hyperref[cit:Statistical exploratory analysis of genetic algorithms]{(Czarn, 2004)}.
+They can capture the intentions of stakeholders more precisely, ignore more implementation-oriented facts, and are more amenable to analysis.
 
 \separate{7}\definition{Chaining Models}{The entity described by a model may just be another model.
 This is called a \underline{chain of models}.
 Chaining models is the basis for refining models from higher levels of abstraction down to the level of implementation details.
 
-For example, we can develop design models of the code, while the code is a model of the computation performed by the computer when the code is executed. \comment{(Ludew03), not in Bibliography yet}.}
+For example, we can develop design models of the code, while the code is a model of the computation performed by the computer when the code is executed.}
 
 \separate{7}Models are useful for specifying the system's structure and behaviour, to separate concepts at different conceptual levels, and to facilitate communication with stakeholders.
 They can also be useful when attempting to understand the system, to validate the system, e.g., detecting errors and omissions in the design, to prototype the system, or in formal analysis of the system properties.
@@ -311,7 +306,7 @@ They encourage a systematic reuse of development knowledge and experience, provi
 
 \subsubsection{Unified Modelling Language}
 
-\definition{UML}{\underline{Unified modelling language (UML)} can be used to model the structure or functionality of software.
+\definition{UML}{\underline{Unified modelling language (UML)} is the standard visual language for describing software and systems; it can be used to model the structure or functionality of software.
 Common examples of its use is in:
 \begin{itemize}
     \item Class diagrams.
@@ -362,9 +357,9 @@ We also have \textit{guard conditions}, which are encased in square brackets, an
 
 This lecture was taught by \hyperref[lecturer-nellybencomo]{Dr Nelly Bencomo}.
 
-\separate{7}\definition{Testing}{Myers (\comment{citation?}) defines \underline{testing} as
+\separate{7}\definition{Testing}{Myers defines \underline{testing} as
 \say{the process of executing a program with the intention of finding errors}
-similarly, Dijstra (\comment{citation?}) defines it as a tool that 
+similarly, Dijstra defines it as a tool that 
 \say{can show the presence of bugs but never their absence}.
 
 We define \underline{software testing} as the process of validating and verifying that a computer program/application /product:
@@ -448,6 +443,12 @@ Some common types of oracles are:
 
 \separate{7}\definition{Severity}{When classifying failure risks, we use \underline{severity}.
 This measures the potential impact of a bug and is generally used alongside likelihood to calculate a risk value (from their product) for each bug.}
+
+\subsubsection{Testing Levels, Integration, and Continuous Integration}
+
+This lecture was taught by \hyperref[lecturer-nellybencomo]{Dr Nelly Bencomo}.
+
+\separate{7}
 
 \subsection{AI in Software Engineering}
 
